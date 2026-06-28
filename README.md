@@ -384,18 +384,17 @@ Agents use `@element.action` syntax for invoking tools:
 # Run tests
 npm test
 
-# Type checking
-npm run typecheck
+# Type checking (the build script runs tsc; use --noEmit for a check-only pass)
+npx tsc --noEmit
 
 # Linting
 npm run lint
 
 # Interactive console with tracing
 npm run test:console
-
-# Start debug server
-npm run debug-server
 ```
+
+> The web debug server is started programmatically (see [Debug Server & Web UI](#debug-server--web-ui) above), not via an npm script. For the MCP debug interface, use `npm run debug-mcp`.
 
 ## Observability
 
